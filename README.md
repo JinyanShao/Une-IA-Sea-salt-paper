@@ -21,7 +21,9 @@ Pour avoir une base de référence, j'ai créé un bot qui joue mécaniquement e
 - voler une carte à la personne qui en a le plus
 - etc.
 
-## L'architecture du modèle
+## L'architecture des modèles
+
+Parlons maintenant des modèles développés avec PyTorch!
 
 ### Le modèle principal
 
